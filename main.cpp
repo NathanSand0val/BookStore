@@ -15,10 +15,13 @@ int main() {
     library.push_back(new Book("The Great Gatsby", 12.99, "F. Scott Fitzgerald", "978-0743273565"));
 
     // 2. TODO: Add a Magazine (Uncomment when Magazine is implemented)
-    // library.push_back(new Magazine("National Geographic", 6.99, "August", 205));
+     library.push_back(new Magazine("National Geographic", 6.99, "August", 205));
 
     // 3. TODO: Add a BookSet (Uncomment when BookSet is implemented)
-    // library.push_back(new BookSet("Harry Potter", 25.50, "J.K. Rowling", "555-12345", 1));
+     library.push_back(new BookSet("Harry Potter", 25.50, "J.K. Rowling", "555-12345", 1));
+
+    // 4. Add a Book (This is my example)
+    library.push_back(new Book("Deserter", 23.99, "Jun-ji Ito", "955-0749487312"));
 
 
     // PRINT THE INVENTORY

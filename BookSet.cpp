@@ -11,4 +11,8 @@ void BookSet::printDetails() {
     // TODO: Print the details. 
     // You can print "Type: BOOK SET (Vol " << volume << ")"
     // You can manually print the title/author, OR you can call Book::printDetails() inside here.
+        std::cout << "Type: BOOK SET"  << " | Volume: " << volume << std::endl;
+        std::cout << "Title: " << title << " | Price: $" << price << std::endl;
+        std::cout << "Author: " << author << " | ISBN: " << isbn << std::endl;
+        std::cout << "-----------------------------" << std::endl;
 }

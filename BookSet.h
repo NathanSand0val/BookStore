@@ -5,7 +5,7 @@
 
 // Inherits from Book, NOT PrintedMedia
 class BookSet : public Book {
-private:
+protected:
     int volume;
 
 public:
